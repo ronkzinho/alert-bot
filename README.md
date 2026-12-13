@@ -3,7 +3,7 @@
 A Discord bot that watches any element on a web page (a price, a stock label, a headline)
 and posts an alert in your channel when it changes. Portfolio sample of the bots I build for clients.
 
-![commands](docs/commands.png) <!-- TODO: screenshot -->
+<!-- TODO: add a screenshot of an alert embed at docs/alert.png -->
 
 ## Commands
 
